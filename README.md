@@ -1,5 +1,7 @@
 # cli-template-toolkit
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 OpenClaw skill toolkit with reusable Python CLI templates and patterns extracted from 12+ tools via Ralph Loop.
 
 ## Contents
